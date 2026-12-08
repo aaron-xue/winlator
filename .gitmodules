@@ -1,12 +1,12 @@
 [submodule "app"]
 	path = app
-	url = https://github.com/brunodev85/winlator-app
+	url = https://github.com/aaron-xue/winlator-app
 	branch = main
 [submodule "vortek"]
 	path = vortek
-	url = https://github.com/brunodev85/vortek
+	url = https://github.com/aaron-xue/vortek
 	branch = main
 [submodule "gladio"]
 	path = gladio
-	url = https://github.com/brunodev85/gladio
+	url = https://github.com/aaron-xue/gladio
 	branch = main
