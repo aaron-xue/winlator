@@ -10,3 +10,7 @@
 	path = gladio
 	url = https://github.com/aaron-xue/gladio
 	branch = main
+[submodule "wine-10.10-custom"]
+	path = wine-10.10-custom
+	url = https://github.com/aaron-xue/wine-10.10-custom
+	branch = master
