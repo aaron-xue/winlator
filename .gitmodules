@@ -14,3 +14,11 @@
 	path = wine-10.10-custom
 	url = https://github.com/aaron-xue/wine-10.10-custom
 	branch = master
+[submodule "box64"]
+	path = box64
+	url = https://github.com/aaron-xue/box64
+	branch = master
+[submodule "mesa3d-custom"]
+	path = mesa3d-custom
+	url = https://github.com/aaron-xue/mesa3d-custom
+	branch = master
